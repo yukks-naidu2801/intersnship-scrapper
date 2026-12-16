@@ -1,0 +1,7 @@
+.env
+.env.*
+boards.json
+candidates.json
+*.pdf
+__pycache__/
+*.sqlite*
